@@ -50,7 +50,15 @@ The main objective of Planet Pulse is to create awareness about environmental pr
 
 ## 👥 Team Members
 
-Add the names and GitHub profiles of all five team members here.
+| S.No. | Name | GitHub ID |
+|---|---|---|
+| 1 | Dharaneesh S | @dharaneeshsivasamy |
+| 2 | Ananthakrishnan S | @Ananthakrishnan S |
+| 3 | Bavineshwar P | @Bavineshwar P |
+| 4 | Bharath T | @Bharath T |
+| 5 | Dheenaprasath N | @Dheena |
+
+
 
 ## 🌎 Our Message
 
