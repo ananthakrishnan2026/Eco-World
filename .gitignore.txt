@@ -1,3 +1,17 @@
-# Task workspace scratch files are not part of the contest submission.
-/work/
-/outputs/
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment files
+.env
+.env.local
