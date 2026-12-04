@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110d">
+  <meta name="description" content="PlanetPulse turns everyday eco-friendly choices into a personal action streak.">
+  <title>PlanetPulse — Small actions, brighter future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="PlanetPulse home"><span class="brand-mark" aria-hidden="true">✳</span><span>planet<span class="brand-light">pulse</span><small>MAKE GOOD THINGS GROW</small></span></a>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#top"><span>◈</span> Overview</a>
+        <a class="nav-link" href="#challenges"><span>◎</span> Challenges <b class="nav-count" id="challenge-nav-count">03</b></a>
+        <a class="nav-link" href="#community"><span>⌁</span> Community</a>
+        <a class="nav-link" href="#learn"><span>↗</span> Learn</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="streak-card"><span class="streak-icon">✦</span><p class="eyebrow">YOUR MOMENTUM</p><strong>One step at a time</strong><p>Every small action adds up.</p></div>
+      <div class="sidebar-foot"><span class="status-dot"></span> LOCAL MODE <span class="foot-separator">·</span> DATA STAYS HERE</div>
+    </aside>
+
+    <main id="main">
+      <header class="topbar" id="top"><div class="mobile-brand"><span class="brand-mark">✳</span> planet<span class="brand-light">pulse</span></div><span class="topbar-label">YOUR PERSONAL ECO SPACE</span><div class="topbar-right"><span class="local-pill"><i class="status-dot"></i> LOCAL MODE</span><div class="avatar" id="avatar">P</div></div></header>
+      <div class="content-wrap">
+        <section class="welcome-row"><div><p class="eyebrow"><span class="live-dot"></span> FRIDAY, DECEMBER 04, 2026</p><h1>A little greener,<br><span>every day.</span></h1><p class="intro">Good choices don’t need to be huge. They just need a place to start.</p></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet">🌎</div><span class="sparkle s1">✦</span><span class="sparkle s2">·</span><span class="sparkle s3">✧</span></div></section>
+
+        <section class="stats-grid" aria-label="Personal eco-action dashboard">
+          <article class="stat-card stat-primary"><div class="stat-top"><span class="stat-icon">↗</span><span class="stat-tag">YOUR ACTIVITY</span></div><div class="stat-number" id="action-total">0</div><div class="stat-label">eco actions logged</div><div class="stat-note">A count of actions you’ve recorded</div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-icon icon-yellow">✧</span><span class="stat-tag">YOUR POINTS</span></div><div class="stat-number"><span id="points-total">0</span><small> pts</small></div><div class="stat-label">community points</div><div class="stat-note">Illustrative game points, not impact data</div><div class="progress-track"><span id="points-progress"></span></div><div class="progress-meta"><span>Next level</span><span id="level-label">Level 1</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-icon icon-lilac">♧</span><span class="stat-tag">PERSONAL BEST</span></div><div class="stat-number"><span id="challenge-total">0</span><small> / 3</small></div><div class="stat-label">challenges completed</div><div class="stat-note">One-time rewards keep their shine</div><div class="challenge-dots" id="challenge-dots" aria-label="Challenge progress"><i></i><i></i><i></i></div></article>
+        </section>
+
+        <div class="section-grid">
+          <section class="panel challenge-panel" id="challenges"><div class="panel-heading"><div><p class="eyebrow">SMALL STEPS, REAL MOMENTUM</p><h2>Eco challenges</h2></div><span class="section-count" id="challenge-progress-label">0 / 3</span></div><p class="panel-subtitle">Pick a small action. Check it off once you’ve done it.</p><div id="challenge-list" class="challenge-list"></div><div class="badge-shelf"><div class="badge-label"><span>✧</span> YOUR BADGES <span class="badge-count" id="badge-count">0 earned</span></div><div id="badge-list" class="badge-list"></div></div></section>
+
+          <section class="panel leaderboard-panel" id="community"><div class="panel-heading"><div><p class="eyebrow">JUST FOR FUN</p><h2>Community board</h2></div><span class="demo-label"><i></i> DEMO DATA</span></div><p class="panel-subtitle">Sample players on this device. No live community connection.</p><div class="leader-list" id="leaderboard"></div><div class="leader-foot"><span>Points are playful and illustrative</span><span>↗</span></div></section>
+        </div>
+
+        <section class="pledge-panel panel"><div class="pledge-copy"><p class="eyebrow">MAKE IT YOURS</p><h2>What’s one good<br>thing you’ll do?</h2><p>Write down a kind-to-Earth action and give it a little momentum.</p><div class="pledge-quote"><span>“</span><p>We do not inherit the Earth from our ancestors; we borrow it from our children.</p><small>— Often attributed to Native American proverb</small></div></div><form id="pledge-form" class="pledge-form"><label for="pledge-name">YOUR NAME</label><input id="pledge-name" name="name" maxlength="28" autocomplete="name" placeholder="What should we call you?" required><label for="pledge-action">YOUR ECO-FRIENDLY ACTION</label><textarea id="pledge-action" name="action" maxlength="140" rows="3" placeholder="e.g. Bring my reusable bottle" required></textarea><div class="form-foot"><span id="char-count">0 / 140</span><button class="button-primary" type="submit">Add my pledge <span aria-hidden="true">↗</span></button></div><p class="form-message" id="form-message" role="status" aria-live="polite"></p></form></section>
+
+        <section class="pledge-feed-section"><div class="panel-heading feed-heading"><div><p class="eyebrow">GOOD THINGS ARE HAPPENING</p><h2>Community pledges</h2></div><span class="feed-count" id="pledge-count">0 pledges</span></div><div id="pledge-feed" class="pledge-feed"></div></section>
+
+        <section class="learn-section" id="learn"><div class="learn-header"><div><p class="eyebrow">A LITTLE MORE CONTEXT</p><h2>Curiosity grows change.</h2></div><p>Learn something new, then decide what to do with it.</p></div><div class="learn-grid"><article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/MlS6QGFccnI?rel=0" title="NASA Science Live: Climate Edition — Extreme Weather" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="media-caption"><span class="media-kicker">WATCH · NASA SCIENCE LIVE</span><h3>Climate, change & extreme weather</h3><p>A conversation with NASA scientists about a changing climate.</p></div></article><article class="infographic-card"><img src="assets/planet-cycle.svg" alt="Illustration showing how small personal choices can flow into a shared cycle of care for the planet"><div class="media-caption"><span class="media-kicker">A QUICK VISUAL</span><h3>Small choices, shared future</h3><p>A reminder of how daily habits connect to the world around us.</p></div></article><article class="infographic-card"><img src="assets/eco-habits.svg" alt="Illustrated guide with four everyday habits: reuse, walk, save energy, and choose plant-rich meals"><div class="media-caption"><span class="media-kicker">FOUR EVERYDAY IDEAS</span><h3>Try what fits your day</h3><p>Simple ideas to adapt to your routine, one at a time.</p></div></article></div><p class="source-note">Video: NASA Science Live. Illustrations: PlanetPulse original visuals. Learning content is informational, not a personal impact estimate.</p></section>
+        <footer class="page-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">✳</span><span>planet<span class="brand-light">pulse</span></span></a><span>Small actions. A brighter future.</span><button class="reset-button" id="reset-data" type="button">Reset local data</button></footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
