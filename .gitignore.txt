@@ -1,0 +1,3 @@
+# Task workspace scratch files are not part of the contest submission.
+/work/
+/outputs/
